@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fishbowl – HTML5 Graphics Benchmark</title>
+<meta name="description" content="Fishbowl: bể cá HTML5 canvas đo hiệu năng đồ họa, có chọn số cá và bật/tắt từng lớp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hud">
+  <div id="logo"><svg viewBox="0 0 30 16"><path d="M2 8Q14-4 24 8Q14 20 2 8ZM22 8L30 2V14Z" fill="#f59a23"/></svg><b>Fish</b>bowl<small>HTML5 Graphics Benchmark</small></div>
+  <svg id="gauge" viewBox="0 0 180 130" aria-label="FPS">
+    <defs><linearGradient id="gf" x2="0" y2="1"><stop offset="0" stop-color="#ffec55"/><stop offset="1" stop-color="#f6a11a"/></linearGradient></defs>
+    <g id="face">
+      <path d="M14 24Q90-2 166 24L146 98Q90 110 34 98Z" fill="url(#gf)" stroke="#ddd" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M44 22v10M72 15v10M100 14v10M128 20v10" stroke="#fff" stroke-width="3" opacity=".7"/>
+      <text id="fpsn" x="84" y="78" text-anchor="middle" font-size="46" fill="#ee7a1c" opacity=".55">60</text>
+      <text x="104" y="93" font-size="14" fill="#ee7a1c" opacity=".5">fps</text>
+    </g>
+    <g id="needle"><path d="M60 106.2L151 24L64 101.8Z" fill="#2a9fd8"/></g>
+  </svg>
+  <div id="label">10 Fish</div>
+</header>
+<canvas id="bowl" width="520" height="1180" aria-label="Bể cá"></canvas>
+<aside id="ctl">
+  <label for="count">Fish</label><br>
+  <select id="count"></select>
+  <h2>Layers</h2>
+  <ul id="layers"></ul>
+</aside>
+<script src="shape.js" defer></script>
+<script src="water.js" defer></script>
+<script src="bowl.js" defer></script>
+<script src="fish.js" defer></script>
+<script src="shine.js" defer></script>
+<script src="audio.js" defer></script>
+<script src="hud.js" defer></script>
+<script src="main.js" defer></script>
+</body>
+</html>
